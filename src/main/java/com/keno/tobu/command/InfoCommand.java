@@ -2,14 +2,15 @@ package com.keno.tobu.command;
 
 import com.keno.tobu.console.ConsoleLogger;
 
-public class InfoCommand {
+public class InfoCommand implements TobuCommand{
     private final ConsoleLogger consoleLogger;
 
     public InfoCommand(ConsoleLogger consoleLogger) {
         this.consoleLogger = consoleLogger;
     }
 
-    public void execute() {
+    @Override
+    public void execute(String...args) {
         consoleLogger.info("""
                 Tobu - Personal Developer CLI
 
